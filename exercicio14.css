@@ -1,0 +1,44 @@
+/* exercicio14.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;      /* 100% da altura da tela */
+    width: 100vw;       /* 100% da largura da tela */
+}
+
+.coluna {
+    flex: 1;            /* Cada "colunaX" ocupa 33.33% */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.coluna1 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.coluna2 {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.coluna3 {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}

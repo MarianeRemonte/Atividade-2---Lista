@@ -1,0 +1,7 @@
+div{
+    background-color: wheat;
+    border-top: solid red;
+    border-bottom: dotted purple;
+    border-left: double green;
+    border-right: dashed blue;
+}

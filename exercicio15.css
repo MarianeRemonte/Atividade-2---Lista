@@ -1,0 +1,25 @@
+#menu ul{
+    list-style: none;
+    position: absolute;
+    top: 40px;
+    left: 700px
+}
+#menu{
+    display: block;
+}
+#menu li{
+    display: inline-block;
+    background: rgb(255, 94, 147);
+    padding: 10px;
+}
+header{
+    background: rgb(255, 109, 199);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: relative;
+}
+body{
+    font-family: Verdana;
+    background: pink;
+}
+ 

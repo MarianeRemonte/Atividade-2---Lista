@@ -1,0 +1,12 @@
+button{
+    padding: 10%;
+    color: crimson;
+    background-color: pink;
+    border: 15px double rgb(rgb(255, 92, 128));
+}
+
+button:active{
+    color: antiquewhite;
+    background-color: blueviolet;
+    border: double rgb(99, 23, 114);
+}

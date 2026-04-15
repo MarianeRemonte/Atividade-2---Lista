@@ -1,0 +1,7 @@
+button{
+    background-color: pink;
+}
+
+button:hover {
+    background-color: purple;
+}
